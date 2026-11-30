@@ -1,0 +1,1 @@
+package ifneeded tarchive @PROJECT_VERSION@ [list load [file join $dir libtarchive[info sharedlibextension]] Tarchive]
